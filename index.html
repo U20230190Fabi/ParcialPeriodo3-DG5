@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Michael Jackson Tribute</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-warning" href="#">
+                MICHAEL JACKSON
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#albums">Álbumes</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#historia">Historia</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Galería</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero text-center" id="inicio">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <h1>MICHAEL JACKSON</h1>
+
+    <p class="glow-text">
+        The King of Pop
+    </p>
+
+            <button class="btn btn-danger btn-lg">
+                Explorar Carrera
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- HISTORIA -->
+
+    <section class="container py-5" id="historia">
+
+        <h2 class="text-center mb-4 text-warning">
+            Historia
+        </h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+
+                <img src="imagenes/michael2.jpg"
+                    class="img-fluid rounded">
+
+            </div>
+
+            <div class="col-md-6">
+
+                <p>
+                    Michael Jackson fue uno de los artistas más influyentes de la historia de la música.
+                    Conocido mundialmente como "The King of Pop", revolucionó la industria musical con
+                    sus increíbles coreografías, videoclips y presentaciones icónicas.
+                </p>
+
+                <p>
+                    Su legado continúa inspirando a millones de personas alrededor del mundo gracias
+                    a su talento, creatividad y estilo único.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- ÁLBUMES -->
+
+<section class="container py-5" id="albums">
+
+    <h2 class="text-center mb-5 text-warning">
+        Álbumes Icónicos
+    </h2>
+
+    <div id="albumCarousel" class="carousel slide" data-bs-ride="carousel">
+
+        <!-- INDICADORES -->
+
+        <div class="carousel-indicators">
+
+            <button type="button" data-bs-target="#albumCarousel" data-bs-slide-to="0" class="active"></button>
+
+            <button type="button" data-bs-target="#albumCarousel" data-bs-slide-to="1"></button>
+
+            <button type="button" data-bs-target="#albumCarousel" data-bs-slide-to="2"></button>
+
+        </div>
+
+        <!-- CONTENIDO -->
+
+        <div class="carousel-inner">
+
+            <!-- ITEM 1 -->
+
+            <div class="carousel-item active">
+
+                <div class="album-card">
+
+                    <img src="imagenes/michael3.png"
+                        class="album-img">
+
+                    <h3>Thriller</h3>
+
+                    <p>
+                        El álbum más vendido de todos los tiempos.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- ITEM 2 -->
+
+            <div class="carousel-item">
+
+                <div class="album-card">
+
+                    <img src="imagenes/michael4.png"
+                        class="album-img">
+
+                    <h3>Bad</h3>
+
+                    <p>
+                        Un álbum icónico de los años 80.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- ITEM 3 -->
+
+            <div class="carousel-item">
+
+                <div class="album-card">
+
+                    <img src="imagenes/michael5.jpg"
+                        class="album-img">
+
+                    <h3>Dangerous</h3>
+
+                    <p>
+                        Revolucionó el pop moderno.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BOTONES -->
+
+        <button class="carousel-control-prev"
+            type="button"
+            data-bs-target="#albumCarousel"
+            data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </button>
+
+        <button class="carousel-control-next"
+            type="button"
+            data-bs-target="#albumCarousel"
+            data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- GALERÍA -->
+
+    <section class="container py-5" id="galeria">
+
+        <h2 class="text-center mb-5 text-warning">
+            Galería
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <img src="imagenes/michael6.jpg"
+                    class="img-fluid gallery-img rounded">
+            </div>
+
+            <div class="col-md-4">
+                <img src="imagenes/michael7.jpg"
+                    class="img-fluid gallery-img rounded">
+            </div>
+
+            <div class="col-md-4">
+                <img src="imagenes/michael8.jpg"
+                    class="img-fluid gallery-img rounded">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="text-center p-4 bg-black">
+
+        <p>
+            © 2026 Michael Jackson Tribute Page
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

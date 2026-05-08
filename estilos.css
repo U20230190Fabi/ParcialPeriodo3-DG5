@@ -1,0 +1,183 @@
+body{
+    background-color: #000;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navbar{
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+.nav-link{
+    color: white !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: gold !important;
+}
+
+.glow-text{
+
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+
+    animation: glowMove 3s infinite ease-in-out;
+
+    text-shadow:
+    0 0 5px #fff,
+    0 0 10px gold,
+    0 0 20px gold,
+    0 0 40px orange;
+
+}
+
+/* ANIMACIÓN */
+
+@keyframes glowMove{
+
+    0%{
+        transform: translateY(0px);
+        text-shadow:
+        0 0 5px #fff,
+        0 0 10px gold,
+        0 0 20px gold;
+    }
+
+    50%{
+        transform: translateY(-8px);
+        text-shadow:
+        0 0 10px #fff,
+        0 0 20px gold,
+        0 0 40px orange,
+        0 0 60px red;
+    }
+
+    100%{
+        transform: translateY(0px);
+        text-shadow:
+        0 0 5px #fff,
+        0 0 10px gold,
+        0 0 20px gold;
+    }
+
+}
+
+.hero{
+    height: 100vh;
+    background: url('https://wallpapercave.com/wp/mJCyUiH.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.content{
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1{
+    font-size: 80px;
+    font-weight: 700;
+    color: gold;
+}
+
+.hero p{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+.album-card{
+    background: #111;
+    border: 1px solid #333;
+
+    padding: 40px;
+    border-radius: 20px;
+
+    text-align: center;
+
+    max-width: 500px;
+    margin: auto;
+
+    transition: 0.5s;
+
+    animation: glow 3s infinite alternate;
+}
+
+.album-card:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 25px gold;
+}
+
+.album-img{
+    width: 100%;
+    max-width: 300px;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+
+    transition: 0.5s;
+}
+
+.album-img:hover{
+    transform: rotate(-2deg) scale(1.05);
+}
+
+.album-card h3{
+    color: gold;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.carousel-item{
+    padding: 30px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    padding: 20px;
+}
+
+@keyframes glow{
+
+    from{
+        box-shadow: 0 0 10px rgba(255,215,0,0.2);
+    }
+
+    to{
+        box-shadow: 0 0 30px rgba(255,215,0,0.6);
+    }
+
+}
+
+@media(max-width:768px)
+{
+    .hero h1{
+        font-size: 45px;
+    }
+
+    .glow-text{
+        font-size: 20px;
+    }
+
+    .album-card{
+        padding: 20px;
+    }
+
+}
